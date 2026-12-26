@@ -12,5 +12,9 @@ Hey, I am Jayasimha K N<br>Computer Science and Engineering student
 ![](https://streak-stats.demolab.com/?user=Jayasimha-49&theme=default_repocard&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jayasimha-49&theme=default_repocard&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jayasimha-49&theme=default)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default)
+
 ---
 [![](https://komarev.com/ghpvc/?username=Jayasimha-49&icon=0&color=0)](https://visitcount.itsvg.in)
