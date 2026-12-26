@@ -17,26 +17,5 @@
 ![](https://github-readme-stats.shion.dev/api?username=Jayasimha-49&theme=default_repocard&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Jayasimha-49&theme=default_repocard&hide_border=false)<br/>
 
-# 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-<h3>🤖 AI Cybersecurity Awareness Chatbot</h3>
-<p>An AI-powered chatbot designed to improve cybersecurity awareness and help users understand online threats.</p>
-</td>
-<td width="50%">
-<h3>🔍 AI-Based Fake Job Detection System</h3>
-<p>An intelligent system designed to identify suspicious job postings and potential recruitment scams using AI/ML.</p>
-</td>
-</tr>
-<tr>
-<td colspan="2">
-<h3>⚡ AI-Powered Smart EV Charging Station Finder</h3>
-<p>A smart platform designed to locate nearby EV charging stations and recommend suitable charging options.</p>
-</td>
-</tr>
-</table>
-
 ---
 [![](https://komarev.com/ghpvc/?username=Jayasimha-49&icon=0&color=0e75b6)](https://visitcount.itsvg.in)
