@@ -13,4 +13,4 @@ Hey, I am Jayasimha K N<br>Computer Science and Engineering student
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jayasimha-49&theme=default_repocard&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Jayasimha-49&icon=0&color=3)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=Jayasimha-49&icon=0&color=008000)](https://visitcount.itsvg.in)
