@@ -1,5 +1,5 @@
 # About Me:
-<h1 align="center">Hey, I'm Jayasimha K N </h1>
+<h3 align="center">Hey, I'm Jayasimha K N </h3>
 
 - 🎓 Computer Science and Engineering Student
 - 💻 Interested in Python, Java, C and Web Development
