@@ -3,8 +3,8 @@
         with:
           github_user_name: Jayasimha-49
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23FF69B4&color_dots=%232B0B18,%23521B36,%23800040,%23C2185B,%23FF69B4
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23FF69B4&color_dots=%232B0B18,%23521B36,%23800040,%23C2185B,%23FF69B4
 
       - name: Push Snake
         uses: crazy-max/ghaction-github-pages@v4
