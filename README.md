@@ -1,21 +1,152 @@
-## About Me:
-<h3 align="center">Hey, I'm Jayasimha K N </h3>
+<div align="center">
 
-- 🎓 Computer Science and Engineering Student
-- 💻 Interested in Python, Java, C and Web Development
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🔐 Interested in Cybersecurity
-- 🚀 Building innovative projects and learning new technologies
-- 📚 Always learning, improving and growing.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B0B18,50:800040,100:FF69B4&height=220&section=header&text=JAYASIMHA%20K%20N&fontSize=45&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=Welcome%20To%20My%20GitHub%20Profile&descAlignY=55&descSize=18"/>
 
-## Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jayasimha-k-n-7ba958412/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jayasimhakn456@gmail.com) 
+<br>
 
-## Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-## GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Jayasimha-49&theme=default_repocard&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Jayasimha-49&theme=default_repocard&hide_border=false)<br/>
+<img src="./jay%20image.jpeg" width="180" height="180" style="border-radius:50%;" />
 
----
-[![](https://komarev.com/ghpvc/?username=Jayasimha-49&icon=0&color=0e75b6)](https://visitcount.itsvg.in)
+</div>
+
+<div align="center">
+
+## 👀 Profile Visitors
+
+<img src="https://komarev.com/ghpvc/?username=Jayasimha-49&label=PROFILE+VIEWS&color=FF69B4&style=for-the-badge" />
+
+</div>
+
+<div align="center">
+
+# 👋 Hey There! I'm Jayasimha K N
+
+### 🚀 Aspiring AI & Machine Learning Engineer
+
+🎓 Engineering Student | 💻 Tech Enthusiast
+
+🌱 Currently Learning and Exploring New Technologies
+
+💡 Passionate about Coding, Technology and Innovation
+
+</div>
+
+<div align="center">
+
+## 💫 What I Do
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h3>🤖 AI & ML</h3>
+Exploring intelligent technologies and smart solutions.
+</td>
+
+<td align="center" width="33%">
+<h3>🐍 Python</h3>
+Learning programming and developing projects.
+</td>
+
+<td align="center" width="33%">
+<h3>💡 Innovation</h3>
+Building creative solutions and learning new technologies.
+</td>
+</tr>
+</table>
+
+</div>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=Aspiring+AI+%26+ML+Engineer;Python+Developer;Technology+Enthusiast;Always+Learning+Something+New!" />
+
+</div>
+<div align="center">
+
+## 🛠️ Tech Stack & Tools
+
+<img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode&theme=dark" />
+
+</div>
+<div align="center">
+<div align="center">
+
+## 🏆 Profile Highlights
+
+<img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-800040?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Language-Python-FF69B4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Platform-GitHub-800040?style=for-the-badge"/>
+
+</div>
+<div align="center">
+
+## 📚 Currently Learning
+
+<img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-Exploring-800040?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine_Learning-Exploring-FF69B4?style=for-the-badge"/>
+
+<br><br>
+
+💡 *Learning, Building and Growing Every Day!*
+
+</div>
+
+<div align="center">
+
+## 📊 My GitHub Statistics
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jayasimha-49&theme=radical" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=Jayasimha-49&theme=radical&hide_border=true" />
+
+<br><br>
+
+<img width="60%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jayasimha-49&theme=radical" />
+
+</div>
+
+<div align="center">
+
+## 🏆 GitHub Achievements
+
+<img src="https://img.shields.io/badge/GitHub-Active%20Developer-800040?style=for-the-badge&logo=github&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Keep-Learning-FF69B4?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Keep-Building-800040?style=for-the-badge"/>
+
+</div>
+
+## 📈 My Contribution Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jayasimha-49&bg_color=141321&color=FF69B4&line=FF69B4&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+<div align="center">
+
+<div align="center">
+
+## 🐍 My Contribution Snake
+
+<img src="https://raw.githubusercontent.com/Jayasimha-49/Jayasimha-49/output/github-contribution-grid-snake-dark.svg" width="100%" />
+
+</div>
+
+## 🌐 Connect With Me
+
+<a href="https://github.com/Jayasimha-49">
+<img src="https://skillicons.dev/icons?i=github" width="45"/>
+</a>
+
+<a href="https://www.linkedin.com/" >
+<img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
+</a>
+
+</div>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B0B18,50:800040,100:FF69B4&height=120&section=footer"/>
+
+### 💗 Thanks for Visiting My Profile!
+
+</div>
